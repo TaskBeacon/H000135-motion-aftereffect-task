@@ -1,0 +1,35 @@
+{
+  "assets": [
+    {
+      "url": "http://127.0.0.1:4195/assets/main-C9Uuhlgj.js",
+      "bytes": 14701,
+      "sha256": "007b233d29cf6bb46f3ae2b20b4c2a3fbb0423988f8eebd118c17d3d977e306b",
+      "content_type": "text/javascript",
+      "http_equals_built_bytes": true
+    },
+    {
+      "url": "http://127.0.0.1:4195/assets/TaskApp-BVm1aUlk.js",
+      "bytes": 304299,
+      "sha256": "bbec8b266dcfd3b62c7d5e15a8389519411239ab93c83535103c9a3e3c972266",
+      "content_type": "text/javascript",
+      "http_equals_built_bytes": true
+    },
+    {
+      "url": "http://127.0.0.1:4195/assets/index-DUN6R2yM.js",
+      "bytes": 126000,
+      "sha256": "dc520b078e8dc975d0a70c9dfa59c8939a90cb52cfdddf3076855c5a48cc7a3b",
+      "content_type": "text/javascript",
+      "http_equals_built_bytes": true
+    }
+  ],
+  "source_sha256": {
+    "main.ts": "b47ac300a945054dfedec671485a162929a59971df9e8032741e6d23957285bb",
+    "vite-env.d.ts": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+    "src\\run_trial.ts": "bc0f4d3d4411796c6d69bcdce863fdb23083f0d3a25e570ee844ce15c195542a",
+    "src\\utils.ts": "fb67de2040c3b2c9eca89b3a0db4a2b72045aa975e800af759e8e74ecc53116d",
+    "config\\config.yaml": "ea9729da927e873e573cf298d4b9a9c5effbaa52697c53ea524a502f4c118123",
+    "config\\config_diagnostic.yaml": "32cd8b9b0bf3dc2586ac6da4e70001a83871e8e552779df1812d765fd5141d2f"
+  },
+  "active_stimuli": "Public procedural Canvas2D; no task media URLs or MP4 playback",
+  "canvas_pixels": "Actual viewport screenshots paired with public DOM phase/geometry; native/web fit in independent parent evidence; no raw toDataURL access"
+}

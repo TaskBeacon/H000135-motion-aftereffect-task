@@ -1,0 +1,7 @@
+import {StimBank,TrialBuilder,runPsyflowExperiment,parsePsyflowConfig} from 'psyflow-web';
+import yaml from '../H000135-motion-aftereffect-task/config/config.yaml?raw';
+const cfg=parsePsyflowConfig(yaml,import.meta.url),bank=new StimBank(cfg.stim_config);
+const trials=[0,.25,.5,.75].map((phase,index)=>{const t=new TrialBuilder({trial_id:index,block_id:'independent_canary',trial_index:index,condition:String(phase)});
+ t.unit(`phase_${phase}`).addStim(...[0,1,2,3].map(i=>bank.rebuild(`patch_${i}`,{phase:[phase,0]})),bank.get('fixation')).waitAndContinue({keys:['space']});return t.build();});
+await runPsyflowExperiment({display_element:document.getElementById('app')!,stimBank:bank,trials});
+document.getElementById('label')!.textContent='Canary complete';

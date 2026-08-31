@@ -1,0 +1,1 @@
+import '../../../H000135-motion-aftereffect-task/tests/semantics.test';

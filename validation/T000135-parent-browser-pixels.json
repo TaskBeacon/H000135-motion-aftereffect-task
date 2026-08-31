@@ -1,0 +1,552 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "trial1:patch0: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial1:patch0: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial1:patch0: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial1:patch0: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    },
+    {
+      "name": "trial1:patch1: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial1:patch1: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial1:patch1: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial1:patch1: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    },
+    {
+      "name": "trial1:patch2: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial1:patch2: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial1:patch2: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial1:patch2: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    },
+    {
+      "name": "trial1:patch3: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial1:patch3: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial1:patch3: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial1:patch3: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch0: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch0: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch0: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch0: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch1: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch1: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch1: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch1: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch2: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch2: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch2: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch2: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch3: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch3: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch3: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial2:patch3: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch0: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch0: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch0: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch0: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch1: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch1: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch1: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch1: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch2: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch2: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch2: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch2: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch3: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch3: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch3: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial3:patch3: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch0: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch0: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch0: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch0: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch1: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch1: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch1: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch1: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch2: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch2: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch2: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch2: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch3: phase agrees within oneCSSpixel at32pxperiod",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch3: digital contrast within .02 of native .4",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch3: fitted carrier residual below1RGB",
+      "passed": true
+    },
+    {
+      "name": "trial4:patch3: independent Gaussian width within1CSSpixel of native25.6",
+      "passed": true
+    }
+  ],
+  "fits": [
+    {
+      "trial": 1,
+      "patch": 0,
+      "DOM_phase": 119.9695999994278,
+      "phase_error_cycles": 0.010745613814762578,
+      "phase_error_csspx": 0.3438596420724025,
+      "contrast": 0.3980964390035043,
+      "rmse_rgb": 0.614783157257908,
+      "sigma_csspx": 25.739585949620974,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "trial": 1,
+      "patch": 1,
+      "DOM_phase": 119.9695999994278,
+      "phase_error_cycles": 0.01093807438202532,
+      "phase_error_csspx": 0.35001838022481024,
+      "contrast": 0.3978005606272938,
+      "rmse_rgb": 0.6340071621981042,
+      "sigma_csspx": 25.502701186436443,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "trial": 1,
+      "patch": 2,
+      "DOM_phase": 119.9695999994278,
+      "phase_error_cycles": 0.011110135043750802,
+      "phase_error_csspx": 0.35552432140002566,
+      "contrast": 0.39722478353780527,
+      "rmse_rgb": 0.6171000724688452,
+      "sigma_csspx": 25.81599421046493,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "trial": 1,
+      "patch": 3,
+      "DOM_phase": 119.9695999994278,
+      "phase_error_cycles": 0.011110217832637659,
+      "phase_error_csspx": 0.3555269706444051,
+      "contrast": 0.39722894173223094,
+      "rmse_rgb": 0.6157879347343489,
+      "sigma_csspx": 25.815994210464943,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "trial": 2,
+      "patch": 0,
+      "DOM_phase": 119.93719999980927,
+      "phase_error_cycles": 0.009809986490452616,
+      "phase_error_csspx": 0.3139195676944837,
+      "contrast": 0.3966353284765816,
+      "rmse_rgb": 0.6296763999481345,
+      "sigma_csspx": 25.797170919977916,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "trial": 2,
+      "patch": 1,
+      "DOM_phase": 119.93719999980927,
+      "phase_error_cycles": 0.009720688773541042,
+      "phase_error_csspx": 0.31106204075331334,
+      "contrast": 0.39745023710769384,
+      "rmse_rgb": 0.6114738689517094,
+      "sigma_csspx": 25.678891614312462,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "trial": 2,
+      "patch": 2,
+      "DOM_phase": 119.93719999980927,
+      "phase_error_cycles": 0.009687232362850295,
+      "phase_error_csspx": 0.30999143561120945,
+      "contrast": 0.39752670662372175,
+      "rmse_rgb": 0.6283285950874653,
+      "sigma_csspx": 25.634827466420077,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "trial": 2,
+      "patch": 3,
+      "DOM_phase": 119.93719999980927,
+      "phase_error_cycles": 0.009689182789983874,
+      "phase_error_csspx": 0.310053849279484,
+      "contrast": 0.3975317576818722,
+      "rmse_rgb": 0.6277125357039645,
+      "sigma_csspx": 25.634827466420084,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "trial": 3,
+      "patch": 0,
+      "DOM_phase": -119.97680000019074,
+      "phase_error_cycles": 0.010366186170230662,
+      "phase_error_csspx": 0.3317179574473812,
+      "contrast": 0.39801343351914975,
+      "rmse_rgb": 0.5761523965711609,
+      "sigma_csspx": 25.76743575326207,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "trial": 3,
+      "patch": 1,
+      "DOM_phase": -119.97680000019074,
+      "phase_error_cycles": 0.00965400125795668,
+      "phase_error_csspx": 0.30892804025461373,
+      "contrast": 0.39776882860933294,
+      "rmse_rgb": 0.6208893231189233,
+      "sigma_csspx": 25.76171306644986,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "trial": 3,
+      "patch": 2,
+      "DOM_phase": -119.97680000019074,
+      "phase_error_cycles": 0.009745440695667185,
+      "phase_error_csspx": 0.3118541022613499,
+      "contrast": 0.3979177457686208,
+      "rmse_rgb": 0.6180497270711917,
+      "sigma_csspx": 25.738232154892685,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "trial": 3,
+      "patch": 3,
+      "DOM_phase": -119.97680000019074,
+      "phase_error_cycles": 0.009744832607083254,
+      "phase_error_csspx": 0.3118346434266641,
+      "contrast": 0.39791855403760634,
+      "rmse_rgb": 0.6174929921351447,
+      "sigma_csspx": 25.738232154892692,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "trial": 4,
+      "patch": 0,
+      "DOM_phase": -119.96279999923706,
+      "phase_error_cycles": 0.010103392500255381,
+      "phase_error_csspx": 0.3233085600081722,
+      "contrast": 0.3969086707125785,
+      "rmse_rgb": 0.5815893241131546,
+      "sigma_csspx": 25.713166639986163,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "trial": 4,
+      "patch": 1,
+      "DOM_phase": -119.96279999923706,
+      "phase_error_cycles": 0.009797127596399946,
+      "phase_error_csspx": 0.3135080830847983,
+      "contrast": 0.3971642914214729,
+      "rmse_rgb": 0.6193865353464393,
+      "sigma_csspx": 25.679701937798605,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "trial": 4,
+      "patch": 2,
+      "DOM_phase": -119.96279999923706,
+      "phase_error_cycles": 0.010091260554943915,
+      "phase_error_csspx": 0.3229203377582053,
+      "contrast": 0.39799753732402005,
+      "rmse_rgb": 0.6176863891616861,
+      "sigma_csspx": 25.60996562626831,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "trial": 4,
+      "patch": 3,
+      "DOM_phase": -119.96279999923706,
+      "phase_error_cycles": 0.010090173514697653,
+      "phase_error_csspx": 0.3228855524703249,
+      "contrast": 0.3979999367823012,
+      "rmse_rgb": 0.6175525108169235,
+      "sigma_csspx": 25.609965626268334,
+      "screenshot_size": [
+        1265,
+        712
+      ],
+      "recorded_viewport": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "scope": "Four actual final-static production-browser screenshots,16patches. Screenshot1265x712 maps to recorded1280x720CSS viewport; subpixel compositor translation/resampling is allowed explicitly. Native mathematical carrier32px, sigma25.6 and digitalcontrast.4 are compared. This is not directCanvas readback, exactCSS-pixel capture, adaptation firstframe observation, photon timing, display gamma or humanperception validation."
+}

@@ -1,0 +1,15 @@
+
+ RUN  v4.0.18 E:/Taskbeacon/psyflow-web-grating135-publish
+
+ ✓ tests/unit/monotonic-clock.test.ts (2 tests) 83ms
+ ✓ tests/unit/audio-preload.test.ts (4 tests) 581ms
+     ✓ waits for fetch AND decode of every sound without playing or resuming  513ms
+ ✓ tests/unit/h135-task.test.ts (13 tests) 48ms
+ ✓ tests/unit/pointer-pursuit.test.ts (16 tests) 398ms
+ ✓ tests/unit/grating.test.ts (11 tests) 860ms
+
+ Test Files  5 passed (5)
+      Tests  46 passed (46)
+   Start at  09:35:14
+   Duration  3.04s (transform 1.06s, setup 0ms, import 2.07s, tests 1.97s, environment 6.85s)
+

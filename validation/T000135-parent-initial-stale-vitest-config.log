@@ -1,0 +1,10 @@
+
+ RUN  v4.0.18 E:/Taskbeacon
+
+ ❯ H000135-motion-aftereffect-task/tests/semantics.test.ts (0 test)
+
+ Test Files  1 failed (1)
+      Tests  no tests
+   Start at  09:34:52
+   Duration  980ms (transform 0ms, setup 0ms, import 0ms, tests 0ms, environment 778ms)
+

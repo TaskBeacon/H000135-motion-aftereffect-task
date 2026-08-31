@@ -1,0 +1,24 @@
+id: H000135
+slug: motion-aftereffect-task
+title: Motion Aftereffect Task
+acquisition: behavior
+variant: html
+license: MIT
+language: Chinese
+canonical: false
+cognitive_domain:
+- perception
+- motion-adaptation
+maturity: smoke_tested
+version:
+  release_tag: v0.1.0
+contracts:
+  taps: v0.2.0
+runtime:
+  profile: web
+  entrypoint: main.ts
+evidence:
+- https://doi.org/10.1038/293139a0
+- https://doi.org/10.1016/S0042-6989(98)00329-0
+maintainer:
+- TaskBeacon

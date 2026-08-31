@@ -1,0 +1,202 @@
+{
+  "status": "pass",
+  "check_count": 35,
+  "checks": [
+    {
+      "name": "rows4_raw18_csv4",
+      "pass": true
+    },
+    {
+      "name": "seed_order",
+      "pass": true
+    },
+    {
+      "name": "reports",
+      "pass": true
+    },
+    {
+      "name": "1_complete_clock",
+      "pass": true
+    },
+    {
+      "name": "1_monotonic_phase_hz",
+      "pass": true
+    },
+    {
+      "name": "1_actual_timing",
+      "pass": true
+    },
+    {
+      "name": "1_phase_continuity",
+      "pass": true
+    },
+    {
+      "name": "1_motion_flags",
+      "pass": true
+    },
+    {
+      "name": "1_csv_phase_timing",
+      "pass": true
+    },
+    {
+      "name": "1_unchanged_timings",
+      "pass": true
+    },
+    {
+      "name": "2_complete_clock",
+      "pass": true
+    },
+    {
+      "name": "2_monotonic_phase_hz",
+      "pass": true
+    },
+    {
+      "name": "2_actual_timing",
+      "pass": true
+    },
+    {
+      "name": "2_phase_continuity",
+      "pass": true
+    },
+    {
+      "name": "2_motion_flags",
+      "pass": true
+    },
+    {
+      "name": "2_csv_phase_timing",
+      "pass": true
+    },
+    {
+      "name": "2_unchanged_timings",
+      "pass": true
+    },
+    {
+      "name": "3_complete_clock",
+      "pass": true
+    },
+    {
+      "name": "3_monotonic_phase_hz",
+      "pass": true
+    },
+    {
+      "name": "3_actual_timing",
+      "pass": true
+    },
+    {
+      "name": "3_phase_continuity",
+      "pass": true
+    },
+    {
+      "name": "3_motion_flags",
+      "pass": true
+    },
+    {
+      "name": "3_csv_phase_timing",
+      "pass": true
+    },
+    {
+      "name": "3_unchanged_timings",
+      "pass": true
+    },
+    {
+      "name": "4_complete_clock",
+      "pass": true
+    },
+    {
+      "name": "4_monotonic_phase_hz",
+      "pass": true
+    },
+    {
+      "name": "4_actual_timing",
+      "pass": true
+    },
+    {
+      "name": "4_phase_continuity",
+      "pass": true
+    },
+    {
+      "name": "4_motion_flags",
+      "pass": true
+    },
+    {
+      "name": "4_csv_phase_timing",
+      "pass": true
+    },
+    {
+      "name": "4_unchanged_timings",
+      "pass": true
+    },
+    {
+      "name": "Nzero_RTretained",
+      "pass": true
+    },
+    {
+      "name": "missingnullcensored",
+      "pass": true
+    },
+    {
+      "name": "no_accuracy",
+      "pass": true
+    },
+    {
+      "name": "summary",
+      "pass": true
+    }
+  ],
+  "files": [
+    {
+      "file": "H000135-motion-aftereffect-task_raw.jsonl",
+      "bytes": 264506,
+      "sha256": "5dc251ae7d529639a3393773a4879c5df86baa33988a94ac383e54e04316f77b"
+    },
+    {
+      "file": "H000135-motion-aftereffect-task_reduced.csv",
+      "bytes": 251173,
+      "sha256": "d503a1e469e261bb3363487e07c611f3dd7379fb6a3c56332cad584cd3ef95e6"
+    },
+    {
+      "file": "H000135-motion-aftereffect-task_reduced.json",
+      "bytes": 384429,
+      "sha256": "ca396550c510052c2ceb399a4e97d4581e0736463f553266daf5d66a2d7f87f5"
+    }
+  ],
+  "clock": "RAF submission software; not physical frames or human MAE",
+  "trials": [
+    {
+      "trial_id": 1,
+      "condition": "right",
+      "report_category": "motion_ceased",
+      "adaptation_to_static_s": 30.034299999952314,
+      "last_drift_to_static_s": 0.041900000095363765,
+      "adaptation_drift_max_frame_interval_s": 0.021299999952316462,
+      "motion_valid": true
+    },
+    {
+      "trial_id": 2,
+      "condition": "right",
+      "report_category": "no_apparent_motion",
+      "adaptation_to_static_s": 30.024899999856956,
+      "last_drift_to_static_s": 0.04059999990463936,
+      "adaptation_drift_max_frame_interval_s": 0.02500000000000213,
+      "motion_valid": true
+    },
+    {
+      "trial_id": 3,
+      "condition": "left",
+      "report_category": "missing",
+      "adaptation_to_static_s": 30.025200000047704,
+      "last_drift_to_static_s": 0.031000000000020123,
+      "adaptation_drift_max_frame_interval_s": 0.01939999985694918,
+      "motion_valid": true
+    },
+    {
+      "trial_id": 4,
+      "condition": "left",
+      "report_category": "motion_ceased",
+      "adaptation_to_static_s": 30.030099999904678,
+      "last_drift_to_static_s": 0.039400000095412224,
+      "adaptation_drift_max_frame_interval_s": 0.018799999952317847,
+      "motion_valid": true
+    }
+  ]
+}

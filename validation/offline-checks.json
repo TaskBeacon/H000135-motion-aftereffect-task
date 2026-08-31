@@ -1,0 +1,29 @@
+{
+  "status": "pass",
+  "own_ts_count": 5,
+  "own_ts_files": [
+    "main.ts",
+    "vite-env.d.ts",
+    "src\\run_trial.ts",
+    "src\\utils.ts",
+    "tests\\semantics.test.ts"
+  ],
+  "test_count": 46,
+  "test_files_count": 5,
+  "own_task_tests": 13,
+  "shared_grating_tests": 11,
+  "runtime_candidate": "074d017",
+  "base": "1182217a67d8dca1901191527040e0bbc618b7e5",
+  "production_build": "full generated138task graph; Vite build exit0",
+  "failed_history": [
+    "Sibling external Vitest entry /@fs resolution failed; actual original task test now executes through one-line runtime wrapper, no test copied or omitted",
+    "Initial owned tsc errors trigger record cast, state resolver annotation, unavailable Resolver export repaired; global H3/H9 duplicate glob observed in initial broad config, scope now uses all own H sources/tests and actual imports",
+    "First forceQuit test showed continuing draws after abort; scoped capture listener fixed; original active stub semantics retained"
+  ],
+  "runtime_published": "074d017ded20f86f84146963793acba5211d236b",
+  "taps": "5PASS0WARN0FAIL",
+  "native_semantics": "12PASS",
+  "browser_data_checks": "35agent +2163parent PASS",
+  "browser_pixel_checks": "64parent PASS",
+  "full_research_browser_run": false
+}
