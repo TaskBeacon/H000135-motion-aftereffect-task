@@ -7,7 +7,7 @@
 | URL / Repository | https://github.com/TaskBeacon/H000135-motion-aftereffect-task |
 | Short Description | Four translating Gabor patches followed by a stationary subjective-duration test |
 | Created By | TaskBeacon |
-| Date Updated | 2026-08-31 |
+| Date Updated | 2026-12-12 |
 | PsyFlow Version | psyflow-web public074d017ded20f86f84146963793acba5211d236b; canonical psyflow05997f |
 | PsychoPy Version | 2025.2.4 |
 | Modality | Visual; keyboard self-report |
@@ -57,6 +57,8 @@ This fixed-pixel task adapts the translation condition and static-test duration 
 | N | `report_category=no_apparent_motion`; reported duration0, while actual motor/report RT remains in `report_rt_s`. |
 | Missing/invalid | `report_category=missing`; durationnull and `duration_censored=true`. This may reflect ongoing sensation or noncompliance and is never imputed as zero or as the30s deadline. |
 | Technical failure | Raw report is retained; `valid_duration_report=false` when `technical_timing_ok=false`. Neither a response nor successful automation proves a human aftereffect. |
+
+Each row records the participant code (`subject_id`), launch mode (`run_mode`) and actual per-block seed (`schedule_seed`). Demo details select `demo` even in the diagnostic profile. Manual diagnostic runs carry `qa`, and manual research runs carry `human`. Check `diagnostic` separately for the shortened trial count. Only analyze verified research sessions. Both responses need a finite RT within the static test window, including the deadline. A malformed or late N response cannot yield a zero-duration observation. Timing failures carry explicit reasons. Fixation and recovery have stimulus ID `fixation`.
 
 ## 3. Configuration Summary
 

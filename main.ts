@@ -1,12 +1,12 @@
 import {BlockUnit,StimBank,SubInfo,TaskSettings,TrialBuilder,mountTaskApp,next_trial_id,parsePsyflowConfig,reset_trial_counter,type CompiledTrial} from 'psyflow-web';
 import {run_trial} from './src/run_trial';
-import {summarize,requireViewport,type Settings} from './src/utils';
+import {summarize,validateProtocol,requireViewport,type Settings} from './src/utils';
 import researchYaml from './config/config.yaml?raw';
 import diagnosticYaml from './config/config_diagnostic.yaml?raw';
 
 export function buildTrials(settings:Settings,stimBank:StimBank):CompiledTrial[]{
  reset_trial_counter();const perBlock=Number(settings.trial_per_block),trials:CompiledTrial[]=[];
- if(perBlock%2||settings.total_trials!==settings.total_blocks*perBlock)throw new Error('Use even balanced blocks and consistent trial count');
+ validateProtocol(settings);
  const wait=(id:string)=>{const t=new TrialBuilder({trial_id:id,block_id:id,trial_index:-1,condition:id}).excludeFromReduced();
   t.unit(id).addStim(stimBank.get(id)).waitAndContinue({keys:[settings.continue_key]});trials.push(t.build());};
  wait('instruction');
@@ -15,6 +15,7 @@ export function buildTrials(settings:Settings,stimBank:StimBank):CompiledTrial[]
   block.generate_conditions({weights:settings.resolve_condition_weights()});
   block.conditions.forEach((condition,index)=>{
    const t=new TrialBuilder({trial_id:next_trial_id(),block_id:blockId,trial_index:index,condition});t.setTrialState('block_idx',blockIdx);
+   t.setTrialState('schedule_seed',settings.block_seed[blockIdx]);
    run_trial(t,condition,{settings,stimBank});
    if(blockIdx===settings.total_blocks-1&&index===perBlock-1)t.finalize((s,r,h)=>h.setTrialState('session_summary',summarize([...r.getReducedRows(),{condition:s.condition,...s.trial_state}])));
    trials.push(t.build());

@@ -1,7 +1,7 @@
 import {describe,it,expect} from 'vitest';
 import {StimBank,TaskSettings,parsePsyflowConfig,type TrialSnapshot,type RuntimeView,type StimSpec} from 'psyflow-web';
 import {buildTrials} from '../main';
-import {score,timing_quality,final_phases,summarize,type Settings} from '../src/utils';
+import {score,timing_quality,timingReasons,final_phases,summarize,type Settings} from '../src/utils';
 import yaml from '../config/config.yaml?raw';
 import diagnostic from '../config/config_diagnostic.yaml?raw';
 import canonical from '../../T000135-motion-aftereffect-task/config/config.yaml?raw';
@@ -33,4 +33,30 @@ describe('canonical sequence and phase handoff',()=>{
   for(let i=0;i<4;i++){const spec=(trial.units[2].stim_refs[i] as (s:TrialSnapshot,r:RuntimeView)=>StimSpec)(snapshot,runtime);expect((spec as {phase:unknown}).phase).toEqual(phases[i]);}
  });
  it('research config is byte-identical to canonical',()=>expect(yaml).toBe(canonical));
+});
+
+describe('audit regressions',()=>{
+ it('requires an in-window finite RT for both responses',()=>{
+  for(const key of ['n','space'])for(const rt of [true,null,-1,NaN,Infinity,30.01]){
+   expect(score(key,rt)).toMatchObject({reported_duration_s:null,missing_response:true});
+  }
+  expect(score('n',.51,'space','n',.5).missing_response).toBe(true);
+ });
+ it('identifies each timing failure',()=>{
+  expect(timingReasons(NaN,30,-.1,Infinity)).toEqual(['adaptation_duration','frame_gap','static_transition_gap']);
+ });
+ it('keeps demo provenance, stimulus identity and actual block seeds',()=>{
+  const c=parsePsyflowConfig(yaml,import.meta.url),s=TaskSettings.from_dict(c.task_config) as Settings;
+  s.triggers=c.trigger_config as Record<string,number>;
+  s.add_subinfo({subject_id:999,preview_mode:'demo'});
+  const bank=new StimBank(c.stim_config);
+  const rows=buildTrials(s,bank).filter(t=>!t.exclude_from_reduced);
+  for(const row of rows){
+   expect(row.trial_state).toMatchObject({subject_id:999,run_mode:'demo',schedule_seed:s.block_seed[Number(row.trial_state.block_idx)]});
+   expect(row.units.map(u=>u.context?.stim_id)).toEqual(['fixation','four_translation_gabors','four_translation_gabors','fixation']);
+  }
+  for(const block of [0,1])expect(rows.filter(t=>t.trial_state.block_idx===block).map(t=>t.condition).sort()).toEqual(['left','left','right','right']);
+  s.condition_weights=[1,0];
+  expect(()=>buildTrials(s,bank)).toThrow(/unweighted/);
+ });
 });

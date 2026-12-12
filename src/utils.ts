@@ -7,13 +7,32 @@ export function requireViewport():true{
  if(innerWidth<600||innerHeight<600)throw new Error('At least600CSSpixels in both viewport dimensions required; no stimulus downscaling');
  return true;
 }
-export function score(response:unknown,rt:unknown,ceasedKey='space',noneKey='n'){
- if(response===noneKey)return {report_category:'no_apparent_motion',reported_duration_s:0,report_rt_s:rt,missing_response:false,duration_censored:false};
- if(response===ceasedKey&&typeof rt==='number'&&Number.isFinite(rt)&&rt>=0)return {report_category:'motion_ceased',reported_duration_s:rt,report_rt_s:rt,missing_response:false,duration_censored:false};
+export function validateProtocol(s:Settings){
+ const blocks=s.diagnostic?1:2;
+ if(s.total_blocks!==blocks||s.trial_per_block!==4||s.total_trials!==4*blocks||
+    [...s.conditions].sort().join(',')!=='left,right'||s.condition_weights!=null)
+  throw new Error('Expected unweighted blocks of two left and two right trials');
+ if(!Number.isFinite(s.max_frame_gap_s)||s.max_frame_gap_s<=0||!Number.isFinite(s.temporal_frequency_hz)||s.temporal_frequency_hz<=0)
+  throw new Error('Motion speed and frame-gap tolerance must be positive');
+ if(s.ceased_key===s.none_key||s.report_keys.length!==2||!s.report_keys.includes(s.ceased_key)||!s.report_keys.includes(s.none_key))
+  throw new Error('Expected distinct cessation and no-motion keys');
+}
+export function score(response:unknown,rt:unknown,ceasedKey='space',noneKey='n',deadline=30){
+ if(typeof rt==='number'&&Number.isFinite(rt)&&rt>=0&&rt<=deadline&&(response===ceasedKey||response===noneKey)){
+  const none=response===noneKey;
+  return {report_category:none?'no_apparent_motion':'motion_ceased',reported_duration_s:none?0:rt,report_rt_s:rt,missing_response:false,duration_censored:false};
+ }
  return {report_category:'missing',reported_duration_s:null,report_rt_s:rt,missing_response:true,duration_censored:true};
 }
+export function timingReasons(exposure:number,requested:number,maxGap:number,transitionGap:number,limit=.05){
+ const reasons:string[]=[];
+ if(!(Number.isFinite(exposure)&&Number.isFinite(requested)&&requested>0&&exposure>0&&Math.abs(exposure-requested)<=limit))reasons.push('adaptation_duration');
+ if(!(Number.isFinite(maxGap)&&maxGap>=0&&maxGap<=limit))reasons.push('frame_gap');
+ if(!(Number.isFinite(transitionGap)&&transitionGap>=0&&transitionGap<=limit))reasons.push('static_transition_gap');
+ return reasons;
+}
 export function timing_quality(exposure:number,requested:number,maxGap:number,transitionGap:number,limit=.05){
- return [exposure,requested,maxGap,transitionGap].every(Number.isFinite)&&Math.abs(exposure-requested)<=limit&&maxGap>=0&&maxGap<=limit&&transitionGap>=0&&transitionGap<=limit;
+ return timingReasons(exposure,requested,maxGap,transitionGap,limit).length===0;
 }
 /** Strict phase handoff: missing animation evidence must never become nominal phase. */
 export function final_phases(value:unknown):[number,number][]{
